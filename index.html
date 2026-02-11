@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning IoT</title>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Learning IoT</h1>
+    <button id="login">S'inscrire</button>
+  </header>
+  <main>
+    <section id="dashboard">
+      <canvas id="iotChart"></canvas>
+      <div id="dataDisplay"></div>
+    </section>
+    <section id="lessons">
+      <h2>Leçons</h2>
+      <button onclick="loadQuiz(1)">Quiz IoT Basique</button>
+      <div id="quiz"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
